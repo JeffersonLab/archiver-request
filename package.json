@@ -1,7 +1,7 @@
 {
     "private": true,
     "devDependencies": {
-        "axios": "^1.11.0",
+        "axios": "^1.21.0",
         "bootstrap": "^4.4.1",
         "bootstrap-vue": "^2.23.1",
         "concurrently": "^9.0.1",
